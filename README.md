@@ -23,6 +23,8 @@ The seed command prompts for a password. Open <http://127.0.0.1:8000/>. On macOS
 
 The reviewed cloud target is GitHub + Render Free + Neon Free PostgreSQL, with an optional Vercel Hobby reverse proxy. The application frontend remains served by FastAPI on Render. See the full [free deployment guide](DEPLOY.md) for account setup, migrations, environment variables, demonstration provisioning, limits, and troubleshooting. No cloud application is considered deployed until its hosted workflows have been verified.
 
+The current Render deployment is available at [eventify-final.onrender.com](https://eventify-final.onrender.com). See the [live deployment audit](doc/LIVE_DEPLOYMENT_AUDIT.md) for public endpoint checks, isolated test results, owner-reported manual verification, and checks that remain blocked.
+
 ## Application reference
 
 The four portals cover students, committee members, committee convenors, and institute administrators. The feature reference, workflow case study, and demonstration evidence are linked below.

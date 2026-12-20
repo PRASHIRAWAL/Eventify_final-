@@ -149,3 +149,9 @@ The local dataset is deliberately small and synthetic. The success predictor req
 ## Conclusion
 
 The demonstration provides a practical, auditable view of Eventify++ V4 from proposal through institutional decision and post-event review. In particular, it shows that explainable readiness findings support decision-making while hard venue rules remain enforceable, and that event analytics and integrity findings are derived from stored evidence. The intentionally unresolved conflict remains available in the persistent demo for hands-on review.
+
+## Hosted demonstration verification
+
+The live Render deployment was subsequently checked without modifying hosted data or restarting the service. `/health` and `/ready` returned HTTP 200; the public home, login page, OpenAPI document and sampled static assets loaded. Sampled protected dashboard, analytics, readiness, integrity and document routes rejected anonymous requests with HTTP 401 and used `Cache-Control: no-store`. Public home and login screenshots are recorded in [the live deployment audit](LIVE_DEPLOYMENT_AUDIT.md).
+
+The owner had already manually verified hosted authentication and the main event lifecycle through certificate release; those results are identified as owner-reported manual checks in the audit. Authenticated automated portal checks and current hosted database record reconciliation were blocked during the audit because the private hosted credential file was unavailable. The isolated suite completed with 44 SQLite regression tests passing, one PostgreSQL-only test skipped in that run, both browser workflows passing, and the PostgreSQL integration suite passing against a disposable database. These isolated checks do not replace authenticated live verification. See [LIVE_DEPLOYMENT_AUDIT.md](LIVE_DEPLOYMENT_AUDIT.md) for the evidence, limitations and release-readiness assessment.
