@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: eventify-v4
+    runtime: python
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: pip install -r requirements-lock.txt
+    startCommand: sh scripts/start_render.sh
+    healthCheckPath: /ready
+    autoDeploy: false
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.1
+      - key: EVENTIFY_ENV
+        value: production
+      - key: EVENTIFY_SECURE_COOKIES
+        value: "1"
+      - key: EVENTIFY_DB_URL
+        sync: false
+      - key: EVENTIFY_MIGRATION_DB_URL
+        sync: false
+      - key: EVENTIFY_ALLOWED_ORIGINS
+        sync: false

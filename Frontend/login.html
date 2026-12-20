@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventify++ · Sign in</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/common.js" defer></script>
+<script src="/account.js" defer></script>
+</head>
+<body class="access">
+<header><a href="/" aria-label="Eventify home"><img src="/logo.png" alt="Eventify++" width="162" height="54"></a>
+<nav id="account" aria-label="Account"><a href="/">Home</a></nav></header>
+<main id="app">
+  <section class="login">
+    <small>Welcome back</small>
+    <h1>Sign in</h1>
+    <p>Use your institute account to open your dashboard.</p>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <form action="/session" method="post">
+      <label>Institute email<input name="email" type="email" autocomplete="username" maxlength="254" required></label>
+
+      <label>Password<input name="password" type="password" autocomplete="current-password"  maxlength="256" required><button class="visibility" type="button" aria-label="Show password">Show</button></label>
+      <button type="button" hidden id="trim" class="alt">Remove extra spaces</button>
+      <button type="submit">Sign in</button>
+    </form>
+    <div class="account-switch">New to Eventify++? <a href="/activate">Activate an invitation</a></div>
+  </section>
+</main>
+</body></html>

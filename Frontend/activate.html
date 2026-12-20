@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventify++ · Activate your account</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/common.js" defer></script>
+<script src="/account.js" defer></script>
+</head>
+<body class="access">
+<header><a href="/" aria-label="Eventify home"><img src="/logo.png" alt="Eventify++" width="162" height="54"></a>
+<nav id="account" aria-label="Account"><a href="/">Home</a></nav></header>
+<main id="app">
+  <section class="login">
+    <small>Campus invitation</small>
+    <h1>Activate your account</h1>
+    <p>Enter the email and single-use code from your institute. Codes expire after 24 hours.</p>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <form action="/activate" method="post">
+      <label>Institute email<input name="email" type="email" autocomplete="username" maxlength="254" required></label>
+      <label>Invitation code<input name="code" autocomplete="one-time-code" spellcheck="false" required></label>
+      <label>Create a password<input name="password" type="password" autocomplete="new-password" minlength="12" aria-describedby="hint" maxlength="256" required><button class="visibility" type="button" aria-label="Show password">Show</button></label>
+      <p id="hint">Use at least 12 characters.</p>
+      <button type="submit">Activate account</button>
+    </form>
+    <div class="account-switch">Already have an account? <a href="/login">Sign in</a></div>
+  </section>
+</main>
+</body></html>

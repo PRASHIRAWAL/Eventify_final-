@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventify++ · Campus events</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/common.js" defer></script>
+<script src="/landing.js" defer></script>
+</head>
+<body class="landing">
+<header><a href="#app" aria-label="Eventify home"><img src="/logo.png" alt="Eventify++" width="162" height="54"></a>
+<nav class="public-links" aria-label="Explore"><a href="#about">Who Are We?</a><a href="#upcoming">Cool Events</a><a href="#schedule">The Schedule</a></nav>
+<nav id="account" aria-label="Account"><a href="/login">Sign in</a><a class="action" href="/activate">Join Eventify</a></nav></header>
+<div class="shell"><main id="app">
+  <div class="intro">
+    <small>✨ Student life, upgraded</small>
+    <h1>Stop Organizing Events Like It's <span>1999.</span></h1>
+    <p>Clashing dates? Lost paperwork? Boring spreadsheets? <strong>We don't do that here.</strong> Welcome to Eventify++, where your campus life actually makes sense.</p>
+    <div class="row"><button data-login>Start Planning 🚀</button><button class="alt" data-tour>Watch Demo ▶</button></div>
+  </div>
+  <div class="path-card">
+    <small>How Eventify++ works</small>
+    <h2>From idea to event</h2>
+    <ol>
+      <li><b>Submit a proposal</b><span>Choose a venue, map outcomes and prepare the budget.</span></li>
+      <li><b>Review and publish</b><span>Get feedback from your convenor and institute.</span></li>
+      <li><b>Welcome students</b><span>Share the calendar, issue tickets and check people in.</span></li>
+    </ol>
+  </div>
+  <div class="story">
+    <div id="about" class="reveal">
+      <h2>Why We're The <em>Main Character</em></h2>
+      <p>Other platforms are just NPCs. We actually change the game.</p>
+      <div class="features">
+        <section><span>🔮</span><h3>Flop or bop?</h3><p>Check your Event Integrity Score to see what still needs work before the big day.</p></section>
+        <section><span>⚔️</span><h3>Clash Killer</h3><p>Trying to book the auditorium when the Dean is speaking? Cute. We'll stop you before you embarrass yourself.</p></section>
+        <section><span>📄</span><h3>Paperwork? Ew.</h3><p>Digital approvals only. Save the trees, save your time, and save your sanity.</p></section>
+      </div>
+    </div>
+    <div id="schedule" class="reveal">
+      <h2>The "No-Excuses" <em>Shared Calendar</em></h2>
+      <p>One calendar to rule them all. If it's not here, it's not happening.</p>
+      <section id="preview"></section>
+      <button data-login>Login to view full schedule</button>
+    </div>
+    <div id="upcoming" class="reveal">
+      <h2>Upcoming Bangers 🔥</h2>
+      <p>Sign in to see what's happening at your institute and grab your ticket.</p>
+      <button data-login>Login Now</button>
+    </div>
+    <footer>
+      <h2>Ready to stop struggling?</h2>
+      <button data-login>Get Eventify++ Now</button>
+      <p>© Eventify++. Made with ❤️ and caffeine.</p>
+      <button id="privacy">Privacy (Boring)</button><button id="terms">Terms (Also Boring)</button>
+    </footer>
+    <button id="guide" aria-label="Eventify Bot">💬 Talk to me!</button>
+  </div>
+</main></div>
+<dialog id="viewer"><form method="dialog"><button>Close</button></form><div id="result"></div></dialog>
+</body></html>
